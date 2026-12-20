@@ -86,7 +86,7 @@ export default function AboutZintle() {
           uk-scrollspy="cls: uk-animation-slide-right-medium"
         >
           <img
-            src="https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597577569_1609019990462459_9155969753040145459_n.jpg"
+            src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597577569_1609019990462459_9155969753040145459_n.jpg"
             alt="Zintle Full Body"
             className="zintle-full"
           />

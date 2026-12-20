@@ -2,15 +2,15 @@ import React from "react";
 
 // CloudFront image URLs (Muhammed folder)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/1000073096.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/1000073096.jpg";
 
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/1000082939.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/2.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/3.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/4.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/5.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Muhammed/6.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/1000082939.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/2.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/3.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/4.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/5.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Muhammed/6.jpg"
 ];
 
 export default function MomoEditorial() {

@@ -1,11 +1,11 @@
 import React from "react";
 
 const niyaImages = [
- "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597276777_845191011476625_5468057120930678414_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597294462_1579807106702969_2406400255434832480_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597341294_854562023855290_4884005913892026060_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597554090_1262392849258999_2136210632167120071_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/598544775_1596265338392491_776237317003461488_n.jpg"
+ "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597276777_845191011476625_5468057120930678414_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597294462_1579807106702969_2406400255434832480_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597341294_854562023855290_4884005913892026060_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597554090_1262392849258999_2136210632167120071_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/598544775_1596265338392491_776237317003461488_n.jpg"
 ];
 
 export default function NiyaGallery() {

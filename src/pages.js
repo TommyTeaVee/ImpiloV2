@@ -139,12 +139,12 @@ export const pages = [
   ];
 
   export const cover_pages =[
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/aes.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/kgothatso.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/face.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/flow.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/gaze.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/learn.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/master_cover.png",
-    "https://d1zrm2iszdbieq.cloudfront.net/assets/mag_cover/runwaway.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/aes.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/kgothatso.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/face.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/flow.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/gaze.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/learn.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/master_cover.png",
+    "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/mag_cover/runwaway.png",
   ]

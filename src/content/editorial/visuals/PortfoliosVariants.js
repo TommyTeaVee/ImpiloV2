@@ -1,7 +1,7 @@
 import React from "react";
 import PortfolioCard from "./PortfolioComponent";
 
-const cloudfrontBase = "https://d1zrm2iszdbieq.cloudfront.net/";
+const cloudfrontBase = "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/";
 
 // Portrait-only portfolio
 export function PortraitPortfolio() {

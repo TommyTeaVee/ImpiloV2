@@ -2,14 +2,14 @@ import React from "react";
 
 // CloudFront image URLs (Abenathi folder)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/IMG-20251230-WA0040.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/IMG-20251230-WA0040.jpg";
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/IMG-20251230-WA0040.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/IMG-20251230-WA0040.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/IMG-20251230-WA0040.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/4.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/5.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Nathi/6.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/IMG-20251230-WA0040.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/IMG-20251230-WA0040.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/IMG-20251230-WA0040.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/4.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/5.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Nathi/6.jpg",
 ];
 export default function AbenathiEditorial() {
   return (

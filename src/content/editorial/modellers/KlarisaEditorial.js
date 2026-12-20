@@ -2,15 +2,15 @@ import React from "react";
 
 // CloudFront image URLs (Klarissa folder)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/600260324_1218208216883878_8807527564035410958_n.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/600260324_1218208216883878_8807527564035410958_n.jpg";
 
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/594817701_1360466918536253_5429566773718177775_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/2.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/3.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/4.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/5.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Repole/6.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/594817701_1360466918536253_5429566773718177775_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/2.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/3.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/4.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/5.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Repole/6.jpg"
 ];
 
 export default function KlarissaEditorial() {

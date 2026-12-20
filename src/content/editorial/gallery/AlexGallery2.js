@@ -2,10 +2,10 @@ import React from "react";
 
 const alexImages = [
 
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Alex/597235561_25468893126083089_8798243625842166663_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Alex/597613140_1174187981033040_6470994187745984638_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Alex/597723630_2243718366128208_8143169235445074438_n.jpg",
-   "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Alex/597723630_2243718366128208_8143169235445074438_n.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Alex/597235561_25468893126083089_8798243625842166663_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Alex/597613140_1174187981033040_6470994187745984638_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Alex/597723630_2243718366128208_8143169235445074438_n.jpg",
+   "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Alex/597723630_2243718366128208_8143169235445074438_n.jpg"
 ];
 
 

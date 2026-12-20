@@ -52,7 +52,7 @@ export default function TimnaNzunzo() {
         {/* Right Image */}
         <div className="uk-width-1-1 uk-width-2-5@m">
           <img
-            src="https://d1zrm2iszdbieq.cloudfront.net/articles/models/Alex/597723630_2243718366128208_8143169235445074438_n.jpg"
+            src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Alex/597723630_2243718366128208_8143169235445074438_n.jpg"
             alt="Timna Nzunzo"
             className="timna-hero"
           />

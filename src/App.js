@@ -104,6 +104,12 @@ const Page = React.forwardRef(({ children }, ref) => (
 /* -------------------------------
    DemoBook Component
 -------------------------------- */
+// ?page=N opens the flipbook at page N (the article pages link back this way)
+const START_PAGE = (() => {
+  const n = parseInt(new URLSearchParams(window.location.search).get("page"), 10);
+  return Number.isFinite(n) && n > 1 ? n - 1 : 0;
+})();
+
 class DemoBook extends React.Component {
   constructor(props) {
     super(props);
@@ -150,6 +156,11 @@ class DemoBook extends React.Component {
   /* -------------------------------
      PAGE CHANGE EVENT
   -------------------------------- */
+  onInit = (e) => {
+    const flip = e?.object;
+    if (flip?.getPageCount) this.setState({ totalPage: flip.getPageCount(), page: START_PAGE });
+  };
+
   onPage = (e) => {
     this.setState({ page: e.data });
   };
@@ -213,6 +224,7 @@ class DemoBook extends React.Component {
           maxHeight={1350}
           size="stretch"
           showCover={true}           // cover page
+          startPage={START_PAGE}
           usePortrait={true}         // single-page mode
           maxShadowOpacity={0.5}
 

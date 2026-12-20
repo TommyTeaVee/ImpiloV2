@@ -2,20 +2,20 @@ import React from "react";
 
 // CloudFront image URLs
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597691611_33189645833982700_8225491170054498505_n.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597691611_33189645833982700_8225491170054498505_n.jpg";
 
 const storyImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/594508902_3532804803526203_322427045526266923_n.jpg",
-  //"https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/mallory-story-2.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/594508902_3532804803526203_322427045526266923_n.jpg",
+  //"https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/mallory-story-2.jpg"
 ];
 
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/gallery/597666477_836852952667707_4298157008924795889_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/gallery/597691611_33189645833982700_8225491170054498505_n.jpg",
- "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597365457_25633973229561269_6284949099148431428_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/gallery/4.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/gallery/5.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/gallery/6.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/gallery/597666477_836852952667707_4298157008924795889_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/gallery/597691611_33189645833982700_8225491170054498505_n.jpg",
+ "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597365457_25633973229561269_6284949099148431428_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/gallery/4.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/gallery/5.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/gallery/6.jpg"
 ];
 
 export default function MalloryEditorial() {

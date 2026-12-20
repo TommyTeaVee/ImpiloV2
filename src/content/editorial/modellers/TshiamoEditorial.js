@@ -2,14 +2,14 @@ import React from "react";
 
 // Hero image (replace with final CloudFront image)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/IMG-20251227-WA0110.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/IMG-20251227-WA0110.jpg";
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/IMG-20251227-WA0110.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/597294462_1579807106702969_2406400255434832480_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/IMG-20251227-WA0123.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/4.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/5.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Tshiamo/.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/IMG-20251227-WA0110.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/597294462_1579807106702969_2406400255434832480_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/IMG-20251227-WA0123.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/4.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/5.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Tshiamo/.jpg"
 ];
 
 

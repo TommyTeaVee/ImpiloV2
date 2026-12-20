@@ -1,14 +1,14 @@
 
 
 const maloryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597509587_1773913143307480_3343662049904525811_n.jpg",
- "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/594492881_839450478990650_6108248294909079814_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/594508902_3532804803526203_322427045526266923_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/595067756_752644143823393_3490901065141491330_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597142850_1541741730305404_3937074414282302100_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597193519_888093877243086_2140226843720845223_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/597577569_1609019990462459_9155969753040145459_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Mallory/594398058_848023231361606_3252975973675872416_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597509587_1773913143307480_3343662049904525811_n.jpg",
+ "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/594492881_839450478990650_6108248294909079814_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/594508902_3532804803526203_322427045526266923_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/595067756_752644143823393_3490901065141491330_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597142850_1541741730305404_3937074414282302100_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597193519_888093877243086_2140226843720845223_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/597577569_1609019990462459_9155969753040145459_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Mallory/594398058_848023231361606_3252975973675872416_n.jpg",
   
 ];
 

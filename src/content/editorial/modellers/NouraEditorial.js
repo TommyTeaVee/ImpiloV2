@@ -2,7 +2,7 @@ import React from "react";
 
 // Example hero image (replace when ready)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Noura/hero.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Noura/hero.jpg";
 
 export default function NouraEditorial() {
   return (

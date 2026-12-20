@@ -2,17 +2,17 @@ import React from "react";
 
 // CloudFront image URLs (Masego folder)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/IMG-20250607-WA0031.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/IMG-20250607-WA0031.jpg";
 
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/IMG-20250607-WA0032.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/IMG-20250607-WA0033.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/3.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/4.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/5.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/6.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/7.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Masego/8.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/IMG-20250607-WA0032.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/IMG-20250607-WA0033.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/3.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/4.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/5.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/6.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/7.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Masego/8.jpg"
 ];
 
 export default function MasegoEditorial() {

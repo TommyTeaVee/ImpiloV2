@@ -1,17 +1,17 @@
 import React from "react";
 
 // Example cloudfront image URLs
-const heroImage = "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/204A5143.JPG?";
+const heroImage = "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/204A5143.JPG?";
 const storyImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/204A5143.JPG?"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/204A5143.JPG?"
 ];
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/204A5143.JPG",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/IMG_2786.JPG",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/IMG_2787.JPG",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/IMG_6317.JPG",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸5.JPG",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Sagery/📸/6.JPG"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/204A5143.JPG",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/IMG_2786.JPG",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/IMG_2787.JPG",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/IMG_6317.JPG",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸5.JPG",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Sagery/📸/6.JPG"
 ];
 
 export default function SageryEditorial() {

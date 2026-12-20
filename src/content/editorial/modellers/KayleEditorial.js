@@ -2,7 +2,7 @@ import React from "react";
 
 // CloudFront image placeholders (replace with final URLs)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Kaylle/hero.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Kaylle/hero.jpg";
 
 export default function KaylleEditorial() {
   return (

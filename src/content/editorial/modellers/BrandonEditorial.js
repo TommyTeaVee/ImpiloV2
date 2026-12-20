@@ -2,13 +2,13 @@ import React from "react";
 
 // CloudFront image URLs (Brandon folder)
 const heroImage =
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Brandon/IMG_0326.jpg";
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Brandon/IMG_0326.jpg";
 
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Brandon/1.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Brandon/2.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Brandon/3.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Brandon/4.jpg"
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Brandon/1.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Brandon/2.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Brandon/3.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Brandon/4.jpg"
 ];
 
 export default function BrandonEditorial() {

@@ -1,14 +1,14 @@
 import React from "react";
 
 // Replace these URLs with your actual cloud-hosted images
-const heroImage = "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597554090_1262392849258999_2136210632167120071_n.jpg";
+const heroImage = "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597554090_1262392849258999_2136210632167120071_n.jpg";
 const storyImages = [
-  //"https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597554090_1262392849258999_2136210632167120071_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597276777_845191011476625_5468057120930678414_n.jpg"
+  //"https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597554090_1262392849258999_2136210632167120071_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597276777_845191011476625_5468057120930678414_n.jpg"
 ];
 const galleryImages = [
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597276777_845191011476625_5468057120930678414_n.jpg",
-  "https://d1zrm2iszdbieq.cloudfront.net/articles/models/Thats_Niya/597294462_1579807106702969_2406400255434832480_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597276777_845191011476625_5468057120930678414_n.jpg",
+  "https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/articles/models/Thats_Niya/597294462_1579807106702969_2406400255434832480_n.jpg",
   "https://d123.cloudfront.net/LaNiya/3.jpg",
   "https://d123.cloudfront.net/LaNiya/4.jpg",
   "https://d123.cloudfront.net/LaNiya/5.jpg",
